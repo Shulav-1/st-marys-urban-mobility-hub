@@ -1,0 +1,93 @@
+.sus-section {
+  margin-bottom: 40px;
+}
+.sus-section h2 {
+  font-size: 1.1rem;
+  margin-bottom: 14px;
+}
+
+.sus-distance {
+  max-width: 220px;
+  margin-bottom: 16px;
+}
+
+.carbon-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.carbon-bar-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 70px;
+  align-items: center;
+  gap: 12px;
+}
+.carbon-bar-row__label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.carbon-bar-track {
+  height: 14px;
+  background: var(--paper);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.carbon-bar-fill {
+  height: 100%;
+  border-radius: 8px;
+  transition: width 0.3s ease;
+}
+.carbon-bar-fill--bus { background: var(--transit-blue); }
+.carbon-bar-fill--rail { background: var(--signal); }
+.carbon-bar-fill--cycle { background: var(--cycle-green); }
+.carbon-bar-fill--walk { background: var(--brand); }
+.carbon-bar-row__value {
+  text-align: right;
+  font-size: 0.85rem;
+  color: #4a5b57;
+}
+.carbon-chart__note {
+  margin: 6px 0 0;
+  font-size: 0.82rem;
+  color: #7a8a86;
+}
+
+.goal-card__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.goal-card__row label {
+  margin: 0;
+}
+.goal-card__target-input {
+  max-width: 100px;
+}
+.goal-bar-track {
+  height: 16px;
+  background: var(--paper);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+.goal-bar-fill {
+  height: 100%;
+  background: var(--cycle-green);
+  border-radius: 8px;
+  transition: width 0.3s ease;
+}
+.goal-card__status {
+  margin: 0 0 18px;
+  color: #4a5b57;
+}
+.goal-card__log {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.goal-card__log input {
+  flex: 1;
+  min-width: 140px;
+}
