@@ -1,0 +1,75 @@
+.dash-section {
+  margin-bottom: 44px;
+}
+.dash-section h2 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+.dash-section__lead {
+  color: #4a5b57;
+  font-size: 0.92rem;
+  max-width: 560px;
+}
+
+.journey-list, .alert-list {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.journey-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.journey-item__modes {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--brand);
+}
+.journey-item__label {
+  color: var(--ink);
+  font-weight: 500;
+  margin-left: 6px;
+}
+.journey-item__meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.journey-item__remove {
+  background: none;
+  border: none;
+  color: var(--alert);
+  font-size: 0.85rem;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.alert-form__row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+}
+.alert-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+}
+.alert-item span:nth-child(2) {
+  flex: 1;
+}
+
+@media (max-width: 640px) {
+  .alert-form__row {
+    grid-template-columns: 1fr;
+  }
+}
