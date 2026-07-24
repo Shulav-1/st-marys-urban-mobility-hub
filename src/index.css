@@ -53,19 +53,36 @@ body {
   flex-direction: column;
 }
 
-h1, h2, h3, h4 {
+h1,
+h2,
+h3,
+h4 {
   font-family: var(--font-display);
   font-weight: 600;
   line-height: 1.15;
   margin: 0 0 0.5em;
   letter-spacing: -0.01em;
 }
-h1 { font-size: clamp(2rem, 4vw, 3rem); }
-h2 { font-size: clamp(1.5rem, 2.6vw, 2rem); }
-h3 { font-size: 1.2rem; }
 
-p { margin: 0 0 1em; }
-a { color: var(--brand); }
+h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+a {
+  color: var(--brand);
+}
 
 .container {
   max-width: var(--max-width);
@@ -74,7 +91,9 @@ a { color: var(--brand); }
   width: 100%;
 }
 
-.mono { font-family: var(--font-mono); }
+.mono {
+  font-family: var(--font-mono);
+}
 
 /* -----------------------------------------------------------
    Signature element: the "route line" divider.
@@ -88,6 +107,7 @@ a { color: var(--brand); }
   gap: 6px;
   margin: 32px 0 24px;
 }
+
 .route-line::before,
 .route-line::after {
   content: "";
@@ -96,6 +116,7 @@ a { color: var(--brand); }
   background: var(--brand);
   border-radius: 3px;
 }
+
 .route-line .dot {
   width: 9px;
   height: 9px;
@@ -119,19 +140,34 @@ a { color: var(--brand); }
   cursor: pointer;
   transition: transform 0.12s ease, box-shadow 0.12s ease;
 }
+
 .btn:focus-visible {
   outline: 3px solid var(--signal);
   outline-offset: 2px;
 }
-.btn-primary { background: var(--brand); color: #fff; }
-.btn-primary:hover { background: var(--brand-dark); }
+
+.btn-primary {
+  background: var(--brand);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--brand-dark);
+}
+
 .btn-ghost {
   background: transparent;
   color: var(--brand);
   border: 1.5px solid var(--brand);
 }
-.btn-ghost:hover { background: rgba(15, 107, 92, 0.08); }
-.btn:active { transform: scale(0.98); }
+
+.btn-ghost:hover {
+  background: rgba(15, 107, 92, 0.08);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
 
 .card {
   background: var(--paper-raised);
@@ -148,7 +184,9 @@ label {
   margin-bottom: 6px;
   color: var(--ink);
 }
-input, select {
+
+input,
+select {
   width: 100%;
   padding: 11px 14px;
   border-radius: 8px;
@@ -158,23 +196,43 @@ input, select {
   background: #fff;
   color: var(--ink);
 }
-input:focus, select:focus {
+
+input:focus,
+select:focus {
   outline: none;
   border-color: var(--brand);
   box-shadow: 0 0 0 3px rgba(15, 107, 92, 0.15);
 }
 
-.field { margin-bottom: 18px; }
+.field {
+  margin-bottom: 18px;
+}
 
-.grid { display: grid; gap: 20px; }
-.grid-2 { grid-template-columns: repeat(2, 1fr); }
-.grid-4 { grid-template-columns: repeat(4, 1fr); }
+.grid {
+  display: grid;
+  gap: 20px;
+}
+
+.grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
 
 @media (max-width: 900px) {
-  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
+
 @media (max-width: 640px) {
-  .grid-2, .grid-4 { grid-template-columns: 1fr; }
+
+  .grid-2,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
 }
 
 .badge {
@@ -186,7 +244,11 @@ input:focus, select:focus {
   background: rgba(15, 107, 92, 0.1);
   color: var(--brand-dark);
 }
-.badge-alert { background: rgba(178, 58, 58, 0.1); color: var(--alert); }
+
+.badge-alert {
+  background: rgba(178, 58, 58, 0.1);
+  color: var(--alert);
+}
 
 .skip-link {
   position: absolute;
@@ -197,8 +259,15 @@ input:focus, select:focus {
   padding: 10px 16px;
   z-index: 100;
 }
-.skip-link:focus { left: 16px; top: 16px; }
+
+.skip-link:focus {
+  left: 16px;
+  top: 16px;
+}
 
 @media (prefers-reduced-motion: reduce) {
-  * { animation: none !important; transition: none !important; }
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
 }

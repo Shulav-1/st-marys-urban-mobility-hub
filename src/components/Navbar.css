@@ -24,9 +24,11 @@
   text-decoration: none;
   white-space: nowrap;
 }
+
 .nav__brand span {
   color: var(--brand);
 }
+
 .nav__brand-dot {
   width: 12px;
   height: 12px;
@@ -42,22 +44,54 @@
 }
 
 .nav__link {
+  display: flex;
+  align-items: center;
+  min-height: 42px;
   padding: 8px 14px;
   border-radius: 999px;
   color: var(--ink);
+  background: transparent;
   text-decoration: none;
   font-size: 0.92rem;
   font-weight: 500;
-  transition: background 0.15s ease, color 0.15s ease;
-}
-.nav__link:hover {
-  background: rgba(15, 107, 92, 0.08);
-}
-.nav__link--active {
-  background: var(--brand);
-  color: #fff;
+  opacity: 1;
+  visibility: visible;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
 }
 
+/* Normal link hover */
+.nav__link:hover {
+  background: rgba(15, 107, 92, 0.08);
+  color: var(--brand-dark);
+}
+
+/* Current selected page */
+.nav__link--active,
+.nav__link--active:visited {
+  background: var(--brand);
+  color: #ffffff;
+}
+
+/* Keep selected page visible when cursor is placed over it */
+.nav__link--active:hover {
+  background: var(--brand-dark);
+  color: #ffffff;
+}
+
+/* Keyboard accessibility */
+.nav__link:focus-visible {
+  outline: 3px solid var(--signal);
+  outline-offset: 2px;
+}
+
+.nav__link--active:focus-visible {
+  background: var(--brand-dark);
+  color: #ffffff;
+}
+
+/* Mobile menu button */
 .nav__toggle {
   display: none;
   flex-direction: column;
@@ -67,6 +101,7 @@
   padding: 8px;
   cursor: pointer;
 }
+
 .nav__toggle span {
   width: 22px;
   height: 2px;
@@ -78,6 +113,7 @@
   .nav__toggle {
     display: flex;
   }
+
   .nav__links {
     display: none;
     position: absolute;
@@ -90,10 +126,19 @@
     padding: 12px 24px 20px;
     gap: 4px;
   }
+
   .nav__links--open {
     display: flex;
   }
+
   .nav__link {
+    width: 100%;
     padding: 12px 14px;
+  }
+
+  .nav__link--active,
+  .nav__link--active:hover {
+    background: var(--brand);
+    color: #ffffff;
   }
 }
